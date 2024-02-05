@@ -1,1 +1,1 @@
-Welcome to the chaat wiki!
+- [CSS Fundamentals](https://github.com/ntrappe/chaat/wiki/CSS-Fundamentals)
