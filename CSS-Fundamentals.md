@@ -1,1 +1,8 @@
-Welcome to the chaat wiki!
+# CSS Fundamentals
+
+### Positions
+#### Static
+#### Fixed
+#### Absolute
+#### Relative
+#### Sticky
