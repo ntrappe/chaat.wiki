@@ -10,9 +10,10 @@ import Stack from 'src/components/Core/Stack.jsx';
 
 ## Examples
 ### Using Internal Page
-<img width="154" alt="Screenshot 2024-06-30 at 5 45 34 PM" src="https://github.com/ntrappe/chaat/assets/33298966/70b67b62-d3bd-4992-ae2e-b5ed08ffe979">
+#### Render
+<img width="154" alt="Light background with title Sitemap and text for pages on the site" src="https://github.com/ntrappe/chaat/assets/33298966/70b67b62-d3bd-4992-ae2e-b5ed08ffe979">
 
-### Code
+#### Code
 ```javascript
 () => (
   <Stack color={'light'}>
@@ -25,9 +26,10 @@ import Stack from 'src/components/Core/Stack.jsx';
 ```
 
 ### Using External Page
-<img width="121" alt="Screenshot 2024-06-30 at 6 01 45 PM" src="https://github.com/ntrappe/chaat/assets/33298966/634eea06-5b63-4d6e-aaa8-bf1484f20320">
+#### Render
+<img width="121" alt="Dark background with title Tech Used and items React, Vite, and Cypress linked" src="https://github.com/ntrappe/chaat/assets/33298966/634eea06-5b63-4d6e-aaa8-bf1484f20320">
 
-### Code
+#### Code
 ```javascript
 () => (
   <Stack color={'dark'}>
