@@ -16,7 +16,7 @@ import Tile from 'src/components/Tile.jsx';
 ### Tile
 | Name | Default | Type | Description |
 | ---- | ------- | ---- | ----------- |
-| border |       | `boolean` | If tile is surrounded by a light border. |
+| border |       | `boolean` | `\| 'true' \| 'false' \|` If tile is surrounded by a light border. |
 
 ### Tile.Front
 ```
