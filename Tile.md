@@ -6,7 +6,7 @@ a tile contains a title and subtitle. The back contains additional descriptions 
 
 ## Import
 ```javascript
-import Tile from 'src/components/Core/Tile.jsx';
+import Tile from 'src/components/Tile.jsx';
 ```
 
 ## Examples
