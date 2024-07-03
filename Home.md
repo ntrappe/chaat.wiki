@@ -1,7 +1,8 @@
 - Components
+  - [Aside](https://github.com/ntrappe/chaat/wiki/Aside) 
+  - [Section](https://github.com/ntrappe/chaat/wiki/Section)
   - [Stack](https://github.com/ntrappe/chaat/wiki/Stack) 
   - [Tile](https://github.com/ntrappe/chaat/wiki/Tile) 
-  - [Aside](https://github.com/ntrappe/chaat/wiki/Aside) 
 - [CSS Fundamentals](https://github.com/ntrappe/chaat/wiki/CSS-Fundamentals)
 - [React Fundamentals](https://github.com/ntrappe/chaat/wiki/React-Fundamentals)
 - [React Common Errors](https://github.com/ntrappe/chaat/wiki/React-Common-Errors)
