@@ -24,6 +24,8 @@ import Section from 'src/components/Section.jsx';
 
 ## Props
 ### Section
+| Name | Default | Type | Description |
+| ---- | ------- | ---- | ----------- |
 | color | `'light'` | `string` | `\| 'light' \| 'dark' \|` Color scheme |
 | gap | `'normal'` | `string` | `\| 'normal' \| 'condensed' \| 'spacious' \| ` The spacing between sections. |
 
