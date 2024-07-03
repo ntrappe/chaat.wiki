@@ -5,7 +5,7 @@
 
 ## Import
 ```javascript
-import Stack from 'src/components/Core/Stack.jsx';
+import Stack from 'src/components/Stack.jsx';
 ```
 
 ## Examples
