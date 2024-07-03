@@ -45,7 +45,7 @@ import Stack from 'src/components/Stack.jsx';
 ### Stack
 | Name | Default | Type | Description |
 | ---- | ------- | ---- | ----------- |
-| color | light | `string` | Specify the color scheme |
+| color | `'light'` | `string` | `| 'light' | 'dark' |` Color scheme |
 
 ### Stack.Heading
 ```
