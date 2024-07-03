@@ -32,9 +32,9 @@ import Aside from 'src/components/Aside.jsx';
 ### Aside
 | Name | Default | Type | Description |
 | ---- | ------- | ---- | ----------- |
-| ~color~ | ~light~ | ~`string`~ | ~Specify the color scheme.~ **IN PROGRESS.** |
+| ~color~ | ~`'light'`~ | ~`string`~ | `\| 'light' \| 'dark' \|` **In Progress** |
 | verticalOffset | `130px` | `string` | Size of gap between the top of the page and the top of the aside. Can be in `px`, `em`, or `rem`. |
-| width | narrow | `string` | How much horizontal space it takes up. |
+| width | `'narrow'` | `string` | `\| 'narrow' \| 'wide' \|` Amount of horizontal space it takes up. |
 
 ### Aside.Item
 ```
