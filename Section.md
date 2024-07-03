@@ -14,12 +14,11 @@ import Section from 'src/components/Section.jsx';
 #### Code
 ```javascript
 () => (
-  <Stack color={'light'}>
-    <Stack.Heading>Sitemap</Stack.Heading>
-    <Stack.InternalPage page={'projects'}>Design Case Studies</Stack.InternalPage>
-    <Stack.InternalPage page={'career'}>Work Experience</Stack.InternalPage>
-    <Stack.InternalPage page={'visual'}>Visual Portfolio</Stack.InternalPage>
-  </Stack>
+  <Section>
+    <Section.Heading>Problem</Section.Heading>
+    <Section.Grid></Section.Grid>
+    <Section.Text>The problem we wanted to solve...</Section.Text>
+  </Section>
 )
 ```
 
