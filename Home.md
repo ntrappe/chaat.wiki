@@ -3,6 +3,7 @@
   - [Section](https://github.com/ntrappe/chaat/wiki/Section)
   - [Stack](https://github.com/ntrappe/chaat/wiki/Stack) 
   - [Tile](https://github.com/ntrappe/chaat/wiki/Tile) 
-- [CSS Fundamentals](https://github.com/ntrappe/chaat/wiki/CSS-Fundamentals)
-- [React Fundamentals](https://github.com/ntrappe/chaat/wiki/React-Fundamentals)
-- [React Common Errors](https://github.com/ntrappe/chaat/wiki/React-Common-Errors)
+- Education
+  - [CSS Fundamentals](https://github.com/ntrappe/chaat/wiki/CSS-Fundamentals)
+  - [React Fundamentals](https://github.com/ntrappe/chaat/wiki/React-Fundamentals)
+  - [React Common Errors](https://github.com/ntrappe/chaat/wiki/React-Common-Errors)
