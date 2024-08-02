@@ -7,3 +7,4 @@
   - [CSS Fundamentals](https://github.com/ntrappe/chaat/wiki/CSS-Fundamentals)
   - [React Fundamentals](https://github.com/ntrappe/chaat/wiki/React-Fundamentals)
   - [React Common Errors](https://github.com/ntrappe/chaat/wiki/React-Common-Errors)
+  - [SOLID Principles](https://github.com/ntrappe/chaat/wiki/SOLID)
