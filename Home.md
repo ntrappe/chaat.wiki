@@ -2,6 +2,7 @@
   - [Aside](https://github.com/ntrappe/chaat/wiki/Aside) 
   - [Preview](https://github.com/ntrappe/chaat/wiki/Preview) 
   - [Section](https://github.com/ntrappe/chaat/wiki/Section)
+  - [Snippet](https://github.com/ntrappe/chaat/wiki/Snippet)
   - [Stack](https://github.com/ntrappe/chaat/wiki/Stack) 
   - [Tile](https://github.com/ntrappe/chaat/wiki/Tile) 
 - Education
