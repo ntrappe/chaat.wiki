@@ -1,8 +1,6 @@
 # Preview
 
-**Description:** A tile is used to convey information in a more dynamic, visual way. The front of 
-a tile contains a title and subtitle. The back contains additional descriptions and visuals.
-
+**Description:** A preview is used to entice the user to learn more about a topic or project. It contains a video that plays automatically, a placeholder image when the video is not playing, and corresponding text about the preview.
 
 ## Import
 ```javascript
@@ -19,6 +17,7 @@ import Preview from 'src/components/Preview.jsx';
     </Preview.Content>
   </Preview>
 }
+```
 
 <img width="200" alt="Rounded box with top half showing an icon and control to play a video and bottom half with title and description" src="https://github.com/user-attachments/assets/0ecbf855-d0c5-4400-af09-cd9cdde19faa">
 
