@@ -1,5 +1,6 @@
 - Components
   - [Aside](https://github.com/ntrappe/chaat/wiki/Aside) 
+  - [Preview](https://github.com/ntrappe/chaat/wiki/Preview) 
   - [Section](https://github.com/ntrappe/chaat/wiki/Section)
   - [Stack](https://github.com/ntrappe/chaat/wiki/Stack) 
   - [Tile](https://github.com/ntrappe/chaat/wiki/Tile) 
