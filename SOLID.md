@@ -9,7 +9,10 @@
 - Component should not be actively changed (could cause breaks) but can be used as the basis of something else
 
 ## Liskov Substitution Principle
+- Subtype (extension) of a class can replace the original class
 
 ## Interface Segregation Principle
+- No code should be dependent on methods it dos not use
+- Only know about relevant methods
 
 ## Dependency Inversion Principle
